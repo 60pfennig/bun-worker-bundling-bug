@@ -1,0 +1,16 @@
+{
+  "name": "worker-bundler-bug",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "scripts": {
+    "buildBinary": "bun build ./index.ts ./worker.ts --compile --outfile server"
+  }
+
+}
